@@ -2,7 +2,7 @@ DocuSense
 
 DocuSense is a Streamlit application for asking questions about PDF documents. It retrieves relevant passages from a document index, generates answers grounded in those passages, and shows source documents and page references.
 
-**Live app:** [notebookdepi.streamlit.app](https://notebookdepi.streamlit.app/)
+**Live app:** ([https://notebookdepi.streamlit.app/](https://finalprojectdepi.streamlit.app/))
 
 ## Features
 

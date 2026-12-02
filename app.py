@@ -14,7 +14,12 @@ try:
     load_dotenv(ROOT / ".env", override=False)
 except ImportError:
     pass
-
+try:
+    for key, value in st.secrets.items():
+        if isinstance(value, str):
+            os.environ.setdefault(key, value)
+except Exception:
+    pass
 from integration import (  # noqa: E402
     CombinedRetriever,
     process_uploaded_pdf,
